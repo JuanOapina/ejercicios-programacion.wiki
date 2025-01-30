@@ -4,7 +4,7 @@ Aquí podrás encontrar todas las secciones para poder implementar tu proyecto d
 
 ## Índice de navegación
 
-* [PROYACTO DE VIDA](./Proyecto.md)
+* [PROYECTO DE VIDA](./Proyecto.md)
 * [PLANES DE PROYECTO](./Planes.md)
 * [LOGROS DE PROYECTO](./Logros.md)
 
